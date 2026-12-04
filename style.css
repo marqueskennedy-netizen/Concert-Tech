@@ -1,51 +1,262 @@
-body {
-    font-family: Arial, sans-serif;
+/* ========== CONFIGURAÇÕES GERAIS ========== */
+* {
     margin: 0;
     padding: 0;
-    background-color: #f7f7f7;
-    color: #428fc2;
-    text-align: center;
- }
- 
- 
- h1 {
-    font-size: 3em;
-    color: #1b2e6b; /* Cor vermelha típica do Pinterest */
-    margin-top: 50px;
- }
- 
- 
- p {
-    font-size: 1.2em;
-    margin: 20px 0;
-    color: #555;
- }
- 
- 
- button {
-    background-color: #1b2e6b; /* Cor vermelha do Pinterest */
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ========== PÁGINA INICIAL ========== */
+.pagina-inicial {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #4facfe 0%, #007bff 100%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     color: white;
-    font-size: 1em;
+}
+
+/* Botão Cadastre-se */
+.btn-cadastre-se {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    background: white;
+    color: #0047ab;
     border: none;
-    border-radius: 5px;
-    padding: 10px 20px;
-    margin: 10px;
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
     cursor: pointer;
-    transition: background-color 0.3s;
- }
- 
- 
- button:hover {
-    background-color: #1b2e6b; /* Cor vermelha escura */
- }
- 
- 
- /* Estilo da imagem */
- img {
-    max-width: 200%;
-    height: auto;
-    margin-top: 30px;
-    border-radius: 10px;
- }
- 
- 
+    transition: 0.3s;
+}
+
+.btn-cadastre-se:hover {
+    background: #f0f0f0;
+}
+
+/* Conteúdo Central */
+.conteudo-central {
+    text-align: center;
+}
+
+.titulo-principal {
+    font-size: 64px;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.subtitulo {
+    font-size: 32px;
+    line-height: 1.4;
+}
+
+/* Botões Inferiores */
+.botoes-inferiores {
+    position: absolute;
+    bottom: 100px;
+    display: flex;
+    gap: 60px;
+}
+
+.btn {
+    background: white;
+    color: #0047ab;
+    border: none;
+    padding: 15px 50px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #f0f0f0;
+}
+
+/* Botão Reclame Aqui */
+.btn-reclame {
+    position: absolute;
+    bottom: 30px;
+    right: 40px;
+    background: white;
+    color: #0047ab;
+    border: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-reclame:hover {
+    background: #f0f0f0;
+}
+
+/* ========== PÁGINA RECLAME AQUI ========== */
+.pagina-reclame {
+    background: linear-gradient(180deg, #4facfe 0%, #007bff 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container-reclame {
+    background: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.logo-icone {
+    font-size: 28px;
+}
+
+.logo-texto {
+    font-size: 22px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.cabecalho h1 {
+    font-size: 32px;
+    color: #0047ab;
+    margin-bottom: 8px;
+}
+
+.cabecalho p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* Formulário */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.grupo-form label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.grupo-form input,
+.grupo-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.grupo-form input:focus,
+.grupo-form textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.grupo-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Botões de Categoria */
+.botoes-categoria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.btn-cat {
+    padding: 12px 8px;
+    background: #e6f2ff;
+    color: #005fc9;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cat.selecionado,
+.btn-cat:hover {
+    background: #007bff;
+    color: white;
+}
+
+/* Botão Enviar */
+.btn-enviar {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-enviar:hover {
+    background: #005fc9;
+}
+
+.aviso {
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+    margin-top: 15px;
+}
+
+/* ========== RESPONSIVIDADE ========== */
+@media (max-width: 768px) {
+    .titulo-principal {
+        font-size: 42px;
+    }
+    .subtitulo {
+        font-size: 22px;
+    }
+    .botoes-inferiores {
+        flex-direction: column;
+        gap: 20px;
+        bottom: 60px;
+    }
+    .btn-cadastre-se,
+    .btn-reclame {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}
