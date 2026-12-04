@@ -7,29 +7,74 @@
     <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-    <!-- Container Principal -->
-    <div class="pagina-inicial">
-        <!-- Botão Cadastre-se no canto superior direito -->
-        <button class="btn-cadastre-se">CADASTRE-SE</button>
+    <div class="fundo">
+        <!-- Botão Canto Superior Direito -->
+        <button class="btn-topo">CADASTRE-SE</button>
 
-        <!-- Conteúdo Central -->
-        <main class="conteudo-central">
-            <h1 class="titulo-principal">Concerto rápido</h1>
-            <p class="subtitulo">
+        <!-- Texto Central -->
+        <div class="texto-central">
+            <h1>Concerto rápido</h1>
+            <p>
                 Rapidez na chegada de<br>
                 informações tecnológicas da<br>
                 escola
             </p>
-        </main>
-
-        <!-- Botões Inferiores -->
-        <div class="botoes-inferiores">
-            <button class="btn login-btn">LOGIN</button>
-            <button class="btn servicos-btn">SERVIÇOS E INFORMAÇÕES</button>
         </div>
 
-        <!-- Botão Reclame Aqui no canto inferior direito -->
-        <button class="btn-reclame" onclick="window.location.href='reclame.html'">RECLAME AQUI</button>
+        <!-- Botões Meio Inferior -->
+        <div class="botoes-meio">
+            <button class="btn-meio">LOGIN</button>
+            <button class="btn-meio">SERVIÇOS E INFORMAÇÕES</button>
+        </div>
+
+        <!-- Botão Abaixo -->
+        <div class="botao-baixo">
+            <button class="btn-meio" onclick="window.location.href='reclame.html'">RECLAME AQUI</button>
+        </div>
     </div>
+</body>
+</html>
+
+Reclame
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concert-Tech — Reclame Aqui</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="fundo-reclame">
+    <div class="caixa-form">
+        <div class="cabecalho">
+            <h2>🦜 Concert-Tech</h2>
+            <h1>Reclame Aqui</h1>
+            <p>Conte o que aconteceu, a gente resolve rápido!</p>
+        </div>
+
+        <form onsubmit="return enviar(this)">
+            <label>Seu nome</label>
+            <input type="text" placeholder="Digite seu nome">
+
+            <label>Turma / Sala</label>
+            <input type="text" placeholder="Ex: 8º B • Sala 12">
+
+            <label>O que aconteceu?</label>
+            <textarea placeholder="Descreva detalhadamente o que aconteceu..."></textarea>
+
+            <label>Categoria</label>
+            <div class="categorias">
+                <button type="button" class="cat">📶 Internet</button>
+                <button type="button" class="cat">💻 Computador</button>
+                <button type="button" class="cat">🏫 Sala de aula</button>
+                <button type="button" class="cat">⋯ Outro</button>
+            </div>
+
+            <button type="submit" class="btn-enviar">ENVIAR RECLAMAÇÃO</button>
+            <p class="pequeno">🔒 Sua reclamação é anônima se você quiser</p>
+        </form>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>

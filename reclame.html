@@ -1,61 +1,104 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Concert-Tech — Reclame Aqui</title>
-    <link rel="stylesheet" href="estilo.css">
-</head>
-<body class="pagina-reclame">
-    <div class="container-reclame">
-        <!-- Cabeçalho -->
-        <div class="cabecalho">
-            <div class="logo">
-                <span class="logo-icone">🦜</span>
-                <span class="logo-texto">Concert-Tech</span>
-            </div>
-            <h1>Reclame Aqui</h1>
-            <p>Conte o que aconteceu, a gente resolve rápido!</p>
-        </div>
+/* ===== PÁGINA RECLAME ===== */
+.fundo-reclame {
+    background: linear-gradient(180deg, #87CEEB 0%, #007bff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
 
-        <!-- Formulário -->
-        <form class="formulario" onsubmit="enviarReclamacao(event)">
-            <!-- Seu Nome -->
-            <div class="grupo-form">
-                <label for="nome">Seu nome</label>
-                <input type="text" id="nome" placeholder="Digite seu nome">
-            </div>
+.caixa-form {
+    background: white;
+    border-radius: 16px;
+    padding: 35px 25px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
 
-            <!-- Turma / Sala -->
-            <div class="grupo-form">
-                <label for="sala">Turma / Sala</label>
-                <input type="text" id="sala" placeholder="Ex: 8º B • Sala 12">
-            </div>
+.cabecalho {
+    text-align: center;
+    margin-bottom: 25px;
+}
 
-            <!-- O que aconteceu? -->
-            <div class="grupo-form">
-                <label for="descricao">O que aconteceu?</label>
-                <textarea id="descricao" placeholder="Descreva detalhadamente o que aconteceu..."></textarea>
-            </div>
+.cabecalho h2 {
+    color: #007bff;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
 
-            <!-- Categoria -->
-            <div class="grupo-form">
-                <label>Categoria</label>
-                <div class="botoes-categoria">
-                    <button type="button" class="btn-cat" data-cat="internet">📶 Internet</button>
-                    <button type="button" class="btn-cat" data-cat="computador">💻 Computador</button>
-                    <button type="button" class="btn-cat" data-cat="sala">🏫 Sala de aula</button>
-                    <button type="button" class="btn-cat" data-cat="outro">⋯ Outro</button>
-                </div>
-            </div>
+.cabecalho h1 {
+    color: #0047ab;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
 
-            <!-- Botão Enviar -->
-            <button type="submit" class="btn-enviar">ENVIAR RECLAMAÇÃO</button>
+.cabecalho p {
+    color: #666;
+    font-size: 15px;
+}
 
-            <p class="aviso">🔒 Sua reclamação é anônima se você quiser</p>
-        </form>
-    </div>
+form label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+    margin: 15px 0 6px;
+    font-size: 15px;
+}
 
-    <script src="script.js"></script>
-</body>
-</html>
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.categorias {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.cat {
+    padding: 10px;
+    background: #e6f2ff;
+    color: #005fc9;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cat:hover, .cat.ativo {
+    background: #007bff;
+    color: white;
+}
+
+.btn-enviar {
+    width: 100%;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.pequeno {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 15px;
+}
+
